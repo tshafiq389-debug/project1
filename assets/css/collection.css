@@ -1,0 +1,278 @@
+.banner {
+    position: relative;
+}
+
+.content1 {
+    position: absolute;
+    bottom: 90px;
+    padding: 50px;
+    left: 30%;
+}
+
+.content1 h2 {
+    color: black;
+    text-transform: uppercase;
+    align-items: center;
+    text-align: center;
+    font-size: 60px;
+}
+
+.content1 p {
+    color: white;
+    align-items: center;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.card{
+      background: linear-gradient(#c9a24d79, rgba(255, 255, 255, 0.473));
+           
+}
+.card h5{
+     text-transform: capitalize;
+     color: #C9A24D;
+    
+}
+.card p{
+     text-transform: capitalize;
+     text-align: justify;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+.c1 img{
+    transition-duration: 1.5s;
+}
+.c1 img:hover{
+    transform: scale(1.1);
+}
+.card button{
+    padding: 4px;
+    background-color: #C9A24D;
+    border: none;
+    font-size: 18px;
+    border-radius: 40px;
+    transition-duration: 1.5s;
+}
+.c1 button{
+    background-color: #C9A24D;
+}
+.card button:hover{
+    background-color: white;
+  
+}
+.card button a:hover{
+      color: #C9A24D;
+}
+.card button a{
+    text-decoration: none;
+    color: white;
+  
+}
+
+.banner {
+    position: relative;
+}
+
+.content1 {
+    position: absolute;
+    bottom: 70px;
+    padding: 50px;
+    left: 20%;
+}
+
+.content1 h2 {
+    color: black;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.content1 p {
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.card {
+    background: linear-gradient(#c9a24d79, rgba(255, 255, 255, 0.473));
+}
+
+.card h5 {
+    text-transform: capitalize;
+    color: #C9A24D;
+}
+
+.card p {
+    text-transform: capitalize;
+    text-align: justify;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.c1 img {
+    transition-duration: 1.5s;
+}
+
+.c1 img:hover {
+    transform: scale(1.1);
+}
+
+.card button {
+    padding: 4px;
+    background-color: #C9A24D;
+    border: none;
+    font-size: 18px;
+    border-radius: 40px;
+    transition-duration: 1.5s;
+}
+
+.card button:hover {
+    background-color: white;
+}
+
+.card button a {
+    text-decoration: none;
+    color: white;
+}
+
+.card button a:hover {
+    color: #C9A24D;
+}
+
+/* ===== Laptop (Medium Screens) ===== */
+@media (max-width: 1200px) {
+    .content1 {
+        left: 15%;
+        padding: 40px;
+    }
+
+    .content1 h2 {
+        font-size: 32px;
+    }
+
+    .content1 p {
+        font-size: 18px;
+    }
+
+    .card h5 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    .card button {
+        font-size: 16px;
+        padding: 3px 8px;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .content1 {
+        bottom: 50px;
+        left: 10%;
+        padding: 30px;
+    }
+
+    .content1 h2 {
+        font-size: 28px;
+    }
+
+    .content1 p {
+        font-size: 16px;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    .card h5 {
+        font-size: 16px;
+    }
+
+    .card p {
+        font-size: 14px;
+    }
+
+    .card button {
+        font-size: 15px;
+        padding: 3px 7px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .content1 {
+        bottom: 40px;
+        left: 5%;
+        padding: 20px;
+    }
+
+    .content1 h2 {
+        font-size: 22px;
+    }
+
+    .content1 p {
+        font-size: 14px;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .card h5 {
+        font-size: 14px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .card button {
+        font-size: 14px;
+        padding: 2px 6px;
+    }
+
+    .c1 img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .content1 {
+        bottom: 30px;
+        left: 2%;
+        padding: 10px;
+    }
+
+    .content1 h2 {
+        font-size: 18px;
+    }
+
+    .content1 p {
+        font-size: 12px;
+    }
+
+    .card h5 {
+        font-size: 12px;
+    }
+
+    .card p {
+        font-size: 11px;
+    }
+
+    .card button {
+        font-size: 12px;
+        padding: 2px 4px;
+    }
+
+    .c1 img {
+        width: 100%;
+        height: auto;
+    }
+}
